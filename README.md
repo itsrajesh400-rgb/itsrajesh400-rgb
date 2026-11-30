@@ -25,7 +25,7 @@ class Ayush:
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,js,html, CSS" />
+<img src="https://skillicons.dev/icons?i=py,js,html,css" />
 
 
 **Web & Backend**
