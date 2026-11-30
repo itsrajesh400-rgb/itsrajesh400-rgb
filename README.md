@@ -1,6 +1,6 @@
 <!-- ❄️ HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,100:0047AB&height=220&section=header&text=Hey,%20I%27m%20Laminez&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=56&descSize=20&animation=fadeIn">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=400&color=timeGradient&section=header&reversal=true&text=I+%27+am++%E2%98%AC+%F0%9D%93%90%F0%9D%94%82%F0%9D%93%BE%F0%9D%93%BC%F0%9D%93%B1+%F0%9D%93%A8%F0%9D%93%AA%F0%9D%93%AD%F0%9D%93%AA%F0%9D%93%BF+%E2%98%AC%E0%BC%92%EA%A7%82++&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&descSize=20&descAlign=35&descAlignY=50">
 
 <!-- ⌨️ TYPING INTRO -->
 <p align="center">
