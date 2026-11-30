@@ -3,9 +3,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=timeGradient&section=header&reversal=true&text=I+%27+am++%E2%98%AC+%F0%9D%93%90%F0%9D%94%82%F0%9D%93%BE%F0%9D%93%BC%F0%9D%93%B1+%F0%9D%93%A8%F0%9D%93%AA%F0%9D%93%AD%F0%9D%93%AA%F0%9D%93%BF+%E2%98%AC%E0%BC%92%EA%A7%82++&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&descSize=20&descAlign=35&descAlignY=50">
 <!-- ⌨️ TYPING INTRO -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <svg="[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Python+Dev+%E2%80%A2+AI%2FML+Explorer+;%E2%80%A2+3D+Game+Creator+%E2%80%A2+Full-Stack+Learner)](https://git.io/typing-svg)">
-</p>
+  <a href="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&width=435&lines=Python+Dev+%E2%80%A2+AI%2FML+Explorer+;%E2%80%A2+3D+Game+Creator+%E2%80%A2+Full-Stack+Learner">
 
 ---
 
