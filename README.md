@@ -4,7 +4,7 @@
 <!-- ⌨️ TYPING INTRO -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <path="[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Python+Dev+%E2%80%A2+AI%2FML+Explorer+;%E2%80%A2+3D+Game+Creator+%E2%80%A2+Full-Stack+Learner)](https://git.io/typing-svg)">
+    <svg="[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Python+Dev+%E2%80%A2+AI%2FML+Explorer+;%E2%80%A2+3D+Game+Creator+%E2%80%A2+Full-Stack+Learner)](https://git.io/typing-svg)">
 </p>
 
 ---
