@@ -1,12 +1,10 @@
 <!-- ❄️ HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=400&color=timeGradient&section=header&reversal=true&text=I+%27+am++%E2%98%AC+%F0%9D%93%90%F0%9D%94%82%F0%9D%93%BE%F0%9D%93%BC%F0%9D%93%B1+%F0%9D%93%A8%F0%9D%93%AA%F0%9D%93%AD%F0%9D%93%AA%F0%9D%93%BF+%E2%98%AC%E0%BC%92%EA%A7%82++&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&descSize=20&descAlign=35&descAlignY=50">
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=timeGradient&section=header&reversal=true&text=I+%27+am++%E2%98%AC+%F0%9D%93%90%F0%9D%94%82%F0%9D%93%BE%F0%9D%93%BC%F0%9D%93%B1+%F0%9D%93%A8%F0%9D%93%AA%F0%9D%93%AD%F0%9D%93%AA%F0%9D%93%BF+%E2%98%AC%E0%BC%92%EA%A7%82++&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&descSize=20&descAlign=35&descAlignY=50">
 <!-- ⌨️ TYPING INTRO -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Building+AI+agents+%26+intelligent+systems+%F0%9F%A4%96;Full-stack+%E2%80%A2+Mobile+%E2%80%A2+SaaS;Turning+ambitious+ideas+into+real+products+%F0%9F%9A%80" alt="Typing intro" />
-  </a>
+    <img src="[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Python+Dev+%E2%80%A2+AI%2FML+Explorer+;%E2%80%A2+3D+Game+Creator+%E2%80%A2+Full-Stack+Learner)](https://git.io/typing-svg)">
 </p>
 
 ---
