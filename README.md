@@ -1,7 +1,6 @@
 <!-- ❄️ HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,100:0047AB&height=220&section=header&text=Hey,%20I%27m%20꧁༒☬ 𝓐𝔂𝓾𝓼𝓱 𝓨𝓪𝓭𝓪𝓿 ☬༒꧂&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=AI%2F%20%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=56&descSize=20&animation=fadeIn" />
-</p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,100:0047AB&height=220&section=header&text=Hey,%20I%27m%20Laminez&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=56&descSize=20&animation=fadeIn">
 
 <!-- ⌨️ TYPING INTRO -->
 <p align="center">
