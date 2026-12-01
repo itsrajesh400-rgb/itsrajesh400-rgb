@@ -44,4 +44,4 @@ class Ayush:
 
 ---
 
-<imb3" />g width="1234" height="716" alt="image_e47989d5" src="https://github.com/user-attachments/assets/1bfc69d5-6cd9-45d3-b793-349c6dabea
+<img width="1234" height="716" alt="image_e47989d5" src="https://github.com/user-attachments/assets/b05b82c7-a26e-4c7a-944b-33faa277101c" />
