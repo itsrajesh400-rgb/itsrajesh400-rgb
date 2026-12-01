@@ -43,5 +43,6 @@ class Ayush:
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 
 ---
+## ⚡2D/3D game character artist⚡
 
 <img width="1234" height="716" alt="image_e47989d5" src="https://github.com/user-attachments/assets/b05b82c7-a26e-4c7a-944b-33faa277101c" />
