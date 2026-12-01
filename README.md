@@ -43,3 +43,5 @@ class Ayush:
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 
 ---
+
+<imb3" />g width="1234" height="716" alt="image_e47989d5" src="https://github.com/user-attachments/assets/1bfc69d5-6cd9-45d3-b793-349c6dabea
